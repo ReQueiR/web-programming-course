@@ -1,10 +1,387 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <title>My Project</title>
-  </head>
-  <body>
-    <h1>Web Programming Course Project</h1>
-  </body>
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bez śladu — Największe katastrofy lotnicze (Najwięcej ofiar)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@700;800&display=swap"
+          rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+<a href="#main-content" class="skip-link">Przejdź do głównej treści</a>
+
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark site-navbar" aria-label="Nawigacja główna">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Bez śladu</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Przełącz menu nawigacji">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html" aria-current="page">Najwięcej ofiar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tajemnicze.html">Najbardziej tajemnicze</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="najnowsze.html">Najnowsze</a>
+                    </li>
+                    <li class="nav-item">
+                        <button type="button" class="btn btn-sm btn-accent ms-lg-2" data-bs-toggle="modal"
+                                data-bs-target="#methodologyModal">
+                            O rankingu
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <div class="container">
+            <h1>Katastrofy lotnicze z największą liczbą ofiar</h1>
+            <p>Zestawienie najtragiczniejszych wypadków w historii lotnictwa cywilnego (z wyłączeniem zamachów z 11
+                września 2001 roku). Kliknij wybrane zdjęcie, aby otworzyć szczegółową tabelę danych.</p>
+        </div>
+    </div>
+</header>
+
+<main id="main-content" class="container">
+    <div class="page-layout">
+        <div>
+            <section aria-labelledby="ranking-heading">
+                <h2 id="ranking-heading" class="section-title">Top 4 pod względem liczby ofiar</h2>
+
+                <div class="ranking-grid">
+                    <article class="ranking-card" data-rank="#1">
+                        <figure>
+                            <button type="button" class="card-img-trigger" data-bs-toggle="modal"
+                                    data-bs-target="#modalTeneryfa"
+                                    aria-label="Otwórz tabelę szczegółów: Katastrofa na Teneryfie">
+                                <img src="teneryfa"
+                                     alt="Lotnisko Los Rodeos na Teneryfie w gęstej mgle — miejsce zderzenia dwóch Boeingów 747 w 1977 roku">
+                            </button>
+                            <figcaption>
+                                <span>Teneryfa, Wyspy Kanaryjskie (1977)</span>
+                                <span>Kliknij zdjęcie</span>
+                            </figcaption>
+                        </figure>
+                        <div class="card-content">
+                            <h3>Katastrofa na Teneryfie</h3>
+                            <div class="card-meta">
+                                <span class="meta-date">27 marca 1977</span>
+                                <span class="meta-victims">583 ofiary</span>
+                            </div>
+                            <p>Zderzenie dwóch Boeingów 747 (KLM 4805 i Pan Am 1736) na spowitym mgłą pasie startowym
+                                lotniska Los Rodeos.</p>
+                        </div>
+                    </article>
+
+                    <article class="ranking-card" data-rank="#2">
+                        <figure>
+                            <button type="button" class="card-img-trigger" data-bs-toggle="modal"
+                                    data-bs-target="#modalJal123"
+                                    aria-label="Otwórz tabelę szczegółów: Lot Japan Airlines 123">
+                                <img src="japonia"
+                                     alt="Boeing 747SR linii Japan Airlines podobny do maszyny z lotu JAL 123">
+                            </button>
+                            <figcaption>
+                                <span>Góra Osutaka, Japonia (1985)</span>
+                                <span>Kliknij zdjęcie</span>
+                            </figcaption>
+                        </figure>
+                        <div class="card-content">
+                            <h3>Lot Japan Airlines 123</h3>
+                            <div class="card-meta">
+                                <span class="meta-date">12 sierpnia 1985</span>
+                                <span class="meta-victims">520 ofiar</span>
+                            </div>
+                            <p>Największa katastrofa pojedynczego samolotu w historii, wywołana wadliwą naprawą tylnej
+                                grodzi ciśnieniowej.</p>
+                        </div>
+                    </article>
+
+                    <article class="ranking-card" data-rank="#3">
+                        <figure>
+                            <button type="button" class="card-img-trigger" data-bs-toggle="modal"
+                                    data-bs-target="#modalCharkhi"
+                                    aria-label="Otwórz tabelę szczegółów: Zderzenie nad Charkhi Dadri">
+                                <img src="arabowie"
+                                     alt="Boeing 747 linii Saudi Arabian Airlines biorący udział w zderzeniu nad Charkhi Dadri">
+                            </button>
+                            <figcaption>
+                                <span>Charkhi Dadri, Indie (1996)</span>
+                                <span>Kliknij zdjęcie</span>
+                            </figcaption>
+                        </figure>
+                        <div class="card-content">
+                            <h3>Zderzenie nad Charkhi Dadri</h3>
+                            <div class="card-meta">
+                                <span class="meta-date">12 listopada 1996</span>
+                                <span class="meta-victims">349 ofiar</span>
+                            </div>
+                            <p>Najtragiczniejsza kolizja w powietrzu, po której upowszechniono obowiązkowy system
+                                antykolizyjny TCAS.</p>
+                        </div>
+                    </article>
+
+                    <article class="ranking-card" data-rank="#4">
+                        <figure>
+                            <button type="button" class="card-img-trigger" data-bs-toggle="modal"
+                                    data-bs-target="#modalThy981"
+                                    aria-label="Otwórz tabelę szczegółów: Lot Turkish Airlines 981">
+                                <img src="turki"
+                                     alt="Samolot McDonnell Douglas DC-10 w barwach Turkish Airlines">
+                            </button>
+                            <figcaption>
+                                <span>Las Ermenonville, Francja (1974)</span>
+                                <span>Kliknij zdjęcie</span>
+                            </figcaption>
+                        </figure>
+                        <div class="card-content">
+                            <h3>Lot Turkish Airlines 981</h3>
+                            <div class="card-meta">
+                                <span class="meta-date">3 marca 1974</span>
+                                <span class="meta-victims">346 ofiar</span>
+                            </div>
+                            <p>Otwarcie wadliwego zamka drzwi luku bagażowego w DC-10 doprowadziło do wybuchowej
+                                dekompresji i utraty sterowności.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-flex">
+        <p class="mb-0">&copy; 2026 Czarna Skrzynka — Projekt edukacyjny (Techniki WWW).</p>
+        <p class="mb-0">Źródła danych: raporty ICAO, ASN, NTSB. <a href="#top">Powrót na górę ↑</a></p>
+    </div>
+</footer>
+
+<div class="modal fade" id="modalTeneryfa" tabindex="-1" aria-labelledby="modalTeneryfaLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-dark text-white">
+                <h2 class="modal-title fs-5 text-white" id="modalTeneryfaLabel">Katastrofa na Teneryfie (KLM 4805 / Pan
+                    Am 1736)</h2>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Zamknij okno"></button>
+            </div>
+            <div class="modal-body">
+                <div class="table-responsive mb-3">
+                    <table class="table table-bordered table-sm details-table align-middle mb-0">
+                        <tbody>
+                        <tr>
+                            <th scope="row">Data zdarzenia</th>
+                            <td>27 marca 1977</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Lokalizacja</th>
+                            <td>Lotnisko Los Rodeos, Teneryfa, Wyspy Kanaryjskie</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Maszyna / Samolot</th>
+                            <td>2× Boeing 747 (747-206B oraz 747-121)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Ofiary / Zaginieni</th>
+                            <td class="modal-victims-value">583 ofiary (61 ocalałych)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Przyczyna / Status</th>
+                            <td>Błąd komunikacji radiowej, gęsta mgła i przedwczesny start KLM</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h3 class="h6 fw-bold mb-2">Opis zdarzenia</h3>
+                <p class="mb-0 text-muted">Zderzenie dwóch Boeingów 747 na spowitym mgłą pasie startowym lotniska Los
+                    Rodeos. Katastrofa doprowadziła do rewolucji w procedurach kokpitowych (CRM) oraz wprowadzenia
+                    ścisłej, ustandaryzowanej frazeologii lotniczej w języku angielskim.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalJal123" tabindex="-1" aria-labelledby="modalJal123Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-dark text-white">
+                <h2 class="modal-title fs-5 text-white" id="modalJal123Label">Lot Japan Airlines 123</h2>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Zamknij okno"></button>
+            </div>
+            <div class="modal-body">
+                <div class="table-responsive mb-3">
+                    <table class="table table-bordered table-sm details-table align-middle mb-0">
+                        <tbody>
+                        <tr>
+                            <th scope="row">Data zdarzenia</th>
+                            <td>12 sierpnia 1985</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Lokalizacja</th>
+                            <td>Góra Osutaka, prefektura Gunma, Japonia</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Maszyna / Samolot</th>
+                            <td>Boeing 747SR-46</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Ofiary / Zaginieni</th>
+                            <td class="modal-victims-value">520 ofiar (4 ocalałych)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Przyczyna / Status</th>
+                            <td>Wadliwa naprawa tylnej grodzi ciśnieniowej wykonana 7 lat wcześniej</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h3 class="h6 fw-bold mb-2">Opis zdarzenia</h3>
+                <p class="mb-0 text-muted">Największa katastrofa pojedynczego samolotu w historii lotnictwa. Pęknięcie
+                    zmęczeniowe źle naprawionej grodzi ciśnieniowej spowodowało dekompresję, oderwanie statecznika
+                    pionowego i utratę wszystkich czterech układów hydraulicznych. Załoga utrzymywała maszynę w
+                    powietrzu przez 32 minuty.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalChartkick" tabindex="-1" aria-labelledby="modalCharkhiLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-dark text-white">
+                <h2 class="modal-title fs-5 text-white" id="modalCharitable">Zderzenie nad Charkhi Dadri (Saudia 763 /
+                    Kazakhstan 1907)</h2>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Zamknij okno"></button>
+            </div>
+            <div class="modal-body">
+                <div class="table-responsive mb-3">
+                    <table class="table table-bordered table-sm details-table align-middle mb-0">
+                        <tbody>
+                        <tr>
+                            <th scope="row">Data zdarzenia</th>
+                            <td>12 listopada 1996</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Lokalizacja</th>
+                            <td>Charkhi Dadri, stan Hariana, Indie</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Maszyna / Samolot</th>
+                            <td>Boeing 747-168B oraz Iljuszyn Ił-76TD</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Ofiary / Zaginieni</th>
+                            <td class="modal-victims-value">349 ofiar (brak ocalałych)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Przyczyna / Status</th>
+                            <td>Zejście załogi Ił-76 poniżej przydzielonego pułapu i brak radaru wtórnego</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h3 class="h6 fw-bold mb-2">Opis zdarzenia</h3>
+                <p class="mb-0 text-muted">Najtragiczniejsza kolizja w powietrzu w dziejach lotnictwa. Załoga Kazakhstan
+                    Airlines nie zrozumiała w pełni instrukcji kontrolera i zeszła na wysokość wznoszącego się Boeinga
+                    747. Po wypadku władze lotnicze upowszechniły obowiązek instalacji systemu unikania kolizji
+                    TCAS.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalThy981" tabindex="-1" aria-labelledby="modalThy981Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-dark text-white">
+                <h2 class="modal-title fs-5 text-white" id="modalThy981Label">Lot Turkish Airlines 981</h2>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Zamknij okno"></button>
+            </div>
+            <div class="modal-body">
+                <div class="table-responsive mb-3">
+                    <table class="table table-bordered table-sm details-table align-middle mb-0">
+                        <tbody>
+                        <tr>
+                            <th scope="row">Data zdarzenia</th>
+                            <td>3 marca 1974</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Lokalizacja</th>
+                            <td>Las Ermenonville koło Paryża, Francja</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Maszyna / Samolot</th>
+                            <td>McDonnell Douglas DC-10-10</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Ofiary / Zaginieni</th>
+                            <td class="modal-victims-value">346 ofiar (brak ocalałych)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Przyczyna / Status</th>
+                            <td>Wadliwy mechanizm ryglowania tylnych drzwi luku bagażowego</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h3 class="h6 fw-bold mb-2">Opis zdarzenia</h3>
+                <p class="mb-0 text-muted">Niedomknięte na skutek wady konstrukcyjnej drzwi luku bagażowego otworzyły
+                    się podczas wznoszenia. Gwałtowna dekompresja spowodowała zapadnięcie się podłogi kabiny
+                    pasażerskiej i zerwanie cięgien sterujących usterzeniem ogonowym.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="methodologyModal" tabindex="-1" aria-labelledby="methodologyModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header bg-dark text-white">
+                <h2 class="modal-title fs-5 text-white" id="methodologyModalLabel">Metodologia i źródła danych</h2>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Zamknij okno"></button>
+            </div>
+            <div class="modal-body">
+                <p>Ranking prezentuje wybrane zdarzenia z historii lotnictwa podzielone na trzy kategorie tematyczne:
+                    liczbę ofiar w wypadkach cywilnych, niewyjaśnione zaginięcia oraz głośne katastrofy z ostatnich
+                    lat.</p>
+                <p class="mb-0">Liczby ofiar obejmują pasażerów, załogę oraz (w stosownych przypadkach) osoby
+                    poszkodowane na ziemi zgodnie z oficjalnymi raportami komisji badania wypadków lotniczych.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
 </html>

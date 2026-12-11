@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bez śladu — Najnowsze katastrofy lotnicze</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a href="#main-content" class="skip-link">Przejdź do głównej treści</a>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark site-navbar" aria-label="Nawigacja główna">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Bez śladu</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Przełącz menu nawigacji">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Najwięcej ofiar</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="tajemnicze.html">Najbardziej tajemnicze</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="najnowsze.html" aria-current="page">Najnowsze</a>
+            </li>
+            <li class="nav-item">
+              <button type="button" class="btn btn-sm btn-accent ms-lg-2" data-bs-toggle="modal" data-bs-target="#methodologyModal">
+                O rankingu
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="hero-section">
+      <div class="container">
+        <h1>Najnowsze katastrofy w lotnictwie cywilnym</h1>
+        <p>Chronologiczny przegląd najpoważniejszych wypadków lotniczych z ostatnich lat. Kliknij dowolne zdjęcie, aby otworzyć tabelę ze szczegółowymi danymi i statusem śledztwa.</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <div class="page-layout">
+      <div>
+        <section aria-labelledby="recent-heading">
+          <h2 id="recent-heading" class="section-title">Ostatnie głośne zdarzenia (2024–2025)</h2>
+
+          <div class="ranking-grid">
+            <article class="ranking-card" data-rank="2025">
+              <figure>
+                <button type="button" class="card-img-trigger" data-bs-toggle="modal" data-bs-target="#modalAngara" aria-label="Otwórz tabelę szczegółów: Lot Angara Airlines 2311">
+                  <img src="placeholer" alt="Samolot Antonow An-24 w barwach linii Angara Airlines">
+                </button>
+                <figcaption>
+                  <span>Tynda, Rosja (lipiec 2025)</span>
+                  <span>Kliknij zdjęcie</span>
+                </figcaption>
+              </figure>
+              <div class="card-content">
+                <div class="mb-2">
+                  <span class="badge bg-warning text-dark">Dochodzenie</span>
+                </div>
+                <h3>Lot Angara Airlines 2311</h3>
+                <div class="card-meta">
+                  <span class="meta-date">24 lipca 2025</span>
+                  <span class="meta-victims">48 ofiar</span>
+                </div>
+                <p>Katastrofa regionalnego samolotu turbośmigłowego Antonow An-24R w rejonie miasta Tynda.</p>
+              </div>
+            </article>
+
+            <article class="ranking-card" data-rank="2025">
+              <figure>
+                <button type="button" class="card-img-trigger" data-bs-toggle="modal" data-bs-target="#modalAirIndia" aria-label="Otwórz tabelę szczegółów: Lot Air India 171">
+                  <img src="placeholder" alt="Boeing 787 Dreamliner linii Air India">
+                </button>
+                <figcaption>
+                  <span>Ahmadabad, Indie (czerwiec 2025)</span>
+                  <span>Kliknij zdjęcie</span>
+                </figcaption>
+              </figure>
+              <div class="card-content">
+                <div class="mb-2">
+                  <span class="badge bg-warning text-dark">Dochodzenie</span>
+                </div>
+                <h3>Lot Air India 171</h3>
+                <div class="card-meta">
+                  <span class="meta-date">12 czerwca 2025</span>
+                  <span class="meta-victims">260 ofiar</span>
+                </div>
+                <p>Boeing 787 rozbił się krótko po starcie z lotniska w Ahmadabadzie — najtragiczniejszy wypadek 2025 roku.</p>
+              </div>
+            </article>
+
+            <article class="ranking-card" data-rank="2025">
+              <figure>
+                <button type="button" class="card-img-trigger" data-bs-toggle="modal" data-bs-target="#modalAe5342" aria-label="Otwórz tabelę szczegółów: Lot American Eagle 5342">
+                  <img src="placeholder" alt="Samolot Bombardier CRJ-700 w barwach American Eagle">
+                </button>
+                <figcaption>
+                  <span>Waszyngton, USA (styczeń 2025)</span>
+                  <span>Kliknij zdjęcie</span>
+                </figcaption>
+              </figure>
+              <div class="card-content">
+                <div class="mb-2">
+                  <span class="badge bg-warning text-dark">Śledztwo NTSB</span>
+                </div>
+                <h3>Lot American Eagle 5342</h3>
+                <div class="card-meta">
+                  <span class="meta-date">29 stycznia 2025</span>
+                  <span class="meta-victims">67 ofiar</span>
+                </div>
+                <p>Kolizja w powietrzu samolotu Bombardier CRJ-701ER ze śmigłowcem wojskowym nad rzeką Potomak.</p>
+              </div>
+            </article>
+
+            <article class="ranking-card" data-rank="2024">
+              <figure>
+                <button type="button" class="card-img-trigger" data-bs-toggle="modal" data-bs-target="#modalJeju" aria-label="Otwórz tabelę szczegółów: Lot Jeju Air 2216">
+                  <img src="placeholder" alt="Boeing 737-800 linii Jeju Air">
+                </button>
+                <figcaption>
+                  <span>Muan, Korea Południowa (grudzień 2024)</span>
+                  <span>Kliknij zdjęcie</span>
+                </figcaption>
+              </figure>
+              <div class="card-content">
+                <div class="mb-2">
+                  <span class="badge bg-secondary">Analiza przyczyn</span>
+                </div>
+                <h3>Lot Jeju Air 2216</h3>
+                <div class="card-meta">
+                  <span class="meta-date">29 grudnia 2024</span>
+                  <span class="meta-victims">179 ofiar</span>
+                </div>
+                <p>Awaryjne lądowanie Boeinga 737-800 bez wysuniętego podwozia i uderzenie w nasyp na końcu pasa.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p class="mb-0">&copy; 2026 Czarna Skrzynka — Projekt edukacyjny (Techniki WWW).</p>
+      <p class="mb-0">Źródła danych: raporty ICAO, ASN, NTSB. <a href="#top">Powrót na górę ↑</a></p>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="modalAngara" tabindex="-1" aria-labelledby="modalAngaraLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header bg-dark text-white">
+          <h2 class="modal-title fs-5 text-white" id="modalAngaraLabel">Lot Angara Airlines 2311</h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Zamknij okno"></button>
+        </div>
+        <div class="modal-body">
+          <div class="table-responsive mb-3">
+            <table class="table table-bordered table-sm details-table align-middle mb-0">
+              <tbody>
+                <tr>
+                  <th scope="row">Data zdarzenia</th>
+                  <td>24 lipca 2025</td>
+                </tr>
+                <tr>
+                  <th scope="row">Lokalizacja</th>
+                  <td>Okolice miasta Tynda, obwód amurski, Rosja</td>
+                </tr>
+                <tr>
+                  <th scope="row">Maszyna / Samolot</th>
+                  <td>Antonow An-24R</td>
+                </tr>
+                <tr>
+                  <th scope="row">Ofiary / Zaginieni</th>
+                  <td class="modal-victims-value">48 ofiar (brak ocalałych)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Przyczyna / Status</th>
+                  <td>W trakcie dochodzenia komisji wypadkowej</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 class="h6 fw-bold mb-2">Opis zdarzenia</h3>
+          <p class="mb-0 text-muted">Regionalny samolot turbośmigłowy Antonow An-24R rozbił się w rejonie miasta Tynda podczas podejścia do lądowania. W katastrofie zginęły wszystkie osoby przebywające na pokładzie.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalAirIndia" tabindex="-1" aria-labelledby="modalAirIndiaLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header bg-dark text-white">
+          <h2 class="modal-title fs-5 text-white" id="modalAirIndiaLabel">Lot Air India 171</h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Zamknij okno"></button>
+        </div>
+        <div class="modal-body">
+          <div class="table-responsive mb-3">
+            <table class="table table-bordered table-sm details-table align-middle mb-0">
+              <tbody>
+                <tr>
+                  <th scope="row">Data zdarzenia</th>
+                  <td>12 czerwca 2025</td>
+                </tr>
+                <tr>
+                  <th scope="row">Lokalizacja</th>
+                  <td>Ahmadabad, stan Gudźarat, Indie</td>
+                </tr>
+                <tr>
+                  <th scope="row">Maszyna / Samolot</th>
+                  <td>Boeing 787 Dreamliner</td>
+                </tr>
+                <tr>
+                  <th scope="row">Ofiary / Zaginieni</th>
+                  <td class="modal-victims-value">260 ofiar (241 na pokładzie, 19 na ziemi; 1 ocalały)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Przyczyna / Status</th>
+                  <td>W trakcie dochodzenia — wypadek krótko po starcie</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 class="h6 fw-bold mb-2">Opis zdarzenia</h3>
+          <p class="mb-0 text-muted">Boeing 787 rozbił się krótko po starcie z lotniska w Ahmadabadzie, uderzając w zabudowania. Zginęło 241 z 242 osób na pokładzie oraz 19 osób na ziemi. Był to najtragiczniejszy wypadek lotniczy 2025 roku.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalAe5342" tabindex="-1" aria-labelledby="modalAe5342Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header bg-dark text-white">
+          <h2 class="modal-title fs-5 text-white" id="modalAe5342Label">Lot American Eagle 5342</h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Zamknij okno"></button>
+        </div>
+        <div class="modal-body">
+          <div class="table-responsive mb-3">
+            <table class="table table-bordered table-sm details-table align-middle mb-0">
+              <tbody>
+                <tr>
+                  <th scope="row">Data zdarzenia</th>
+                  <td>29 stycznia 2025</td>
+                </tr>
+                <tr>
+                  <th scope="row">Lokalizacja</th>
+                  <td>Rzeka Potomak, Waszyngton, USA</td>
+                </tr>
+                <tr>
+                  <th scope="row">Maszyna / Samolot</th>
+                  <td>Bombardier CRJ-701ER oraz śmigłowiec UH-60 Black Hawk</td>
+                </tr>
+                <tr>
+                  <th scope="row">Ofiary / Zaginieni</th>
+                  <td class="modal-victims-value">67 ofiar (64 w samolocie, 3 w śmigłowcu)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Przyczyna / Status</th>
+                  <td>Kolizja w powietrzu na podejściu do lotniska (śledztwo NTSB)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 class="h6 fw-bold mb-2">Opis zdarzenia</h3>
+          <p class="mb-0 text-muted">Samolot pasażerski podchodzący do lądowania na lotnisku im. Ronalda Reagana zderzył się w powietrzu z wojskowym śmigłowcem UH-60 Black Hawk i spadł do rzeki Potomak.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalJeju" tabindex="-1" aria-labelledby="modalJejuLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header bg-dark text-white">
+          <h2 class="modal-title fs-5 text-white" id="modalJejuLabel">Lot Jeju Air 2216</h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Zamknij okno"></button>
+        </div>
+        <div class="modal-body">
+          <div class="table-responsive mb-3">
+            <table class="table table-bordered table-sm details-table align-middle mb-0">
+              <tbody>
+                <tr>
+                  <th scope="row">Data zdarzenia</th>
+                  <td>29 grudnia 2024</td>
+                </tr>
+                <tr>
+                  <th scope="row">Lokalizacja</th>
+                  <td>Port lotniczy Muan, Korea Południowa</td>
+                </tr>
+                <tr>
+                  <th scope="row">Maszyna / Samolot</th>
+                  <td>Boeing 737-800</td>
+                </tr>
+                <tr>
+                  <th scope="row">Ofiary / Zaginieni</th>
+                  <td class="modal-victims-value">179 ofiar (2 ocalałych członków załogi)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Przyczyna / Status</th>
+                  <td>Lądowanie bez wysuniętego podwozia i uderzenie w nasyp (analiza przyczyn)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 class="h6 fw-bold mb-2">Opis zdarzenia</h3>
+          <p class="mb-0 text-muted">Boeing 737-800 lądował awaryjnie bez wysuniętego podwozia na pasie lotniska w Muan, wypadł poza drogę startową i uderzył w betonowy nasyp systemu ILS. Katastrofę przeżyły jedynie dwie osoby z personelu pokładowego.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="methodologyModal" tabindex="-1" aria-labelledby="methodologyModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-dark text-white">
+          <h2 class="modal-title fs-5 text-white" id="methodologyModalLabel">Metodologia i źródła danych</h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Zamknij okno"></button>
+        </div>
+        <div class="modal-body">
+          <p class="mb-0">Podstrona „Najnowsze” prezentuje wybrane wypadki lotnictwa cywilnego z lat 2024–2025. W przypadku otwartych śledztw ostateczne przyczyny mogą ulec zmianie po publikacji raportów końcowych.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
