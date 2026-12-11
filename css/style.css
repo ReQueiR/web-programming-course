@@ -354,3 +354,88 @@ select:focus-visible {
         text-align: center;
     }
 }
+
+.calendar-box {
+  padding: 0;
+  overflow: hidden;
+  border-left: 1px solid var(--color-border);
+}
+
+.calendar-header {
+  background-color: var(--color-navy);
+  color: #ffffff;
+  padding: 1rem 1.25rem;
+  border-bottom: 3px solid var(--color-accent);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.calendar-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #cbd5e1;
+  font-weight: 600;
+}
+
+.calendar-date {
+  background-color: var(--color-accent);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.35rem;
+  white-space: nowrap;
+}
+
+.calendar-body {
+  padding: 1.25rem;
+}
+
+.calendar-title {
+  font-size: 1.15rem;
+  margin-bottom: 0.2rem;
+}
+
+.calendar-year {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--color-muted);
+  margin-bottom: 1rem;
+}
+
+.calendar-desc {
+  font-size: 0.88rem;
+  color: var(--color-muted);
+  margin-bottom: 0;
+}
+
+.counter-display {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  text-align: center;
+  margin-bottom: 1.1rem;
+}
+
+.counter-number {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: var(--color-danger);
+  line-height: 1.1;
+}
+
+.counter-unit {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--color-muted);
+  margin-top: 0.3rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
