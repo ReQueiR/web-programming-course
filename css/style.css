@@ -439,3 +439,63 @@ select:focus-visible {
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
+
+.card-img-trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  text-align: left;
+}
+
+.card-img-trigger::after {
+  content: "Kliknij, aby zobaczyć tabelę danych";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.68);
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  z-index: 2;
+}
+
+.card-img-trigger:hover::after,
+.card-img-trigger:focus-visible::after {
+  opacity: 1;
+}
+
+.ranking-card figcaption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sidebar-thumb {
+  margin: 0 0 1rem 0;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-navy);
+}
+
+.sidebar-thumb img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.sidebar-thumb:hover img {
+  transform: scale(1.04);
+}
