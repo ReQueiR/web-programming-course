@@ -1,382 +1,454 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bez śladu — Najciekawsze katastrofy i incydenty lotnicze</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bez śladu — Najciekawsze katastrofy i incydenty lotnicze</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@700;800&display=swap"
+          rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body id="top">
-  <a href="#main-content" class="skip-link">Przejdź do głównej treści</a>
+<a href="#main-content" class="skip-link">Przejdź do głównej treści</a>
 
-  <header>
+<header>
     <nav class="navbar navbar-expand-lg navbar-dark site-navbar" aria-label="Nawigacja główna">
-      <div class="container">
-        <a class="navbar-brand" href="index.html">Bez śladu</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Przełącz menu nawigacji">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="mainNav">
-          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
-            <li class="nav-item">
-              <a class="nav-link" href="index.html">Najwięcej ofiar</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="tajemnicze.html">Najbardziej tajemnicze</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="najciekawsze.html" aria-current="page">Najciekawsze</a>
-            </li>
-            <li class="nav-item">
-              <button type="button" class="btn btn-sm btn-accent ms-lg-2" data-bs-toggle="modal" data-bs-target="#methodologyModal">
-                O rankingu
-              </button>
-            </li>
-          </ul>
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Bez śladu</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Przełącz menu nawigacji">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Najwięcej ofiar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tajemnicze.html">Najbardziej tajemnicze</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="najciekawsze.html" aria-current="page">Najciekawsze</a>
+                    </li>
+                    <li class="nav-item">
+                        <button type="button" class="btn btn-sm btn-accent ms-lg-2" data-bs-toggle="modal"
+                                data-bs-target="#methodologyModal">
+                            O rankingu
+                        </button>
+                    </li>
+                </ul>
+            </div>
         </div>
-      </div>
     </nav>
 
     <div class="hero-section">
-      <div class="container">
-        <h1>Najciekawsze katastrofy i incydenty lotnicze</h1>
-        <p>Niezwykłe zbiegi okoliczności, błędy jednostek miary oraz spektakularne lądowania awaryjne, które przeszły do historii lotnictwa. Kliknij wybrane zdjęcie, aby otworzyć tabelę szczegółów.</p>
-      </div>
+        <div class="container">
+            <h1>Najciekawsze katastrofy i incydenty lotnicze</h1>
+            <p>Niezwykłe zbiegi okoliczności, błędy jednostek miary oraz spektakularne lądowania awaryjne, które
+                przeszły do historii lotnictwa. Kliknij wybrane zdjęcie, aby otworzyć tabelę szczegółów.</p>
+        </div>
     </div>
-  </header>
+</header>
 
-  <main id="main-content" class="container">
+<main id="main-content" class="container">
     <div class="page-layout">
-      <div>
-        <section aria-labelledby="interesting-heading">
-          <h2 id="interesting-heading" class="section-title">Top 4 najbardziej niezwykłych przypadków</h2>
+        <div>
+            <section aria-labelledby="interesting-heading">
+                <h2 id="interesting-heading" class="section-title">Najbardziej interesujące wypadki lotnicze</h2>
 
-          <div class="ranking-grid">
-            <article class="ranking-card" data-rank="#1">
-              <figure>
-                <button type="button" class="card-img-trigger" data-bs-toggle="modal" data-bs-target="#modalGimli" aria-label="Otwórz tabelę szczegółów: Szybowiec z Gimli">
-                  <img src="img/gimli.jpg" alt="Boeing 767 linii Air Canada znany jako Szybowiec z Gimli po lądowaniu bez paliwa">
-                </button>
-                <figcaption>
-                  <span>Gimli, Kanada (1983)</span>
-                  <span>Kliknij zdjęcie</span>
-                </figcaption>
-              </figure>
-              <div class="card-content">
-                <div class="mb-2">
-                  <span class="badge bg-success">Wszyscy przeżyli</span>
-                </div>
-                <h3>Szybowiec z Gimli (Air Canada 143)</h3>
-                <div class="card-meta">
-                  <span class="meta-date">23 lipca 1983</span>
-                  <span class="meta-victims">0 ofiar</span>
-                </div>
-                <p>Przez pomyłkę funtów z kilogramami Boeingowi 767 zabrakło paliwa w locie — piloci poszybowali na dawny pas wojskowy.</p>
-              </div>
-            </article>
+                <div class="ranking-grid">
+                    <article class="ranking-card" data-rank="#1">
+                        <figure>
+                            <button type="button" class="card-img-trigger" data-bs-toggle="modal"
+                                    data-bs-target="#modalGimli"
+                                    aria-label="Otwórz tabelę szczegółów: Szybowiec z Gimli">
+                                <img src="img/gimli.jpg"
+                                     alt="Boeing 767 linii Air Canada znany jako Szybowiec z Gimli po lądowaniu bez paliwa">
+                            </button>
+                            <figcaption>
+                                <span>Gimli, Kanada (1983)</span>
+                                <span>Kliknij zdjęcie</span>
+                            </figcaption>
+                        </figure>
+                        <div class="card-content">
+                            <div class="mb-2">
+                                <span class="badge bg-success">Wszyscy przeżyli</span>
+                            </div>
+                            <h3>Szybowiec z Gimli (Air Canada 143)</h3>
+                            <div class="card-meta">
+                                <span class="meta-date">23 lipca 1983</span>
+                                <span class="meta-victims">0 ofiar</span>
+                            </div>
+                            <p>Przez pomyłkę funtów z kilogramami Boeingowi 767 zabrakło paliwa w locie — piloci
+                                poszybowali na dawny pas wojskowy.</p>
+                        </div>
+                    </article>
 
-            <article class="ranking-card" data-rank="#2">
-              <figure>
-                <button type="button" class="card-img-trigger" data-bs-toggle="modal" data-bs-target="#modalAloha" aria-label="Otwórz tabelę szczegółów: Lot Aloha Airlines 243">
-                  <img src="img/aloha.jpg" alt="Uszkodzony Boeing 737 linii Aloha Airlines bez części dachu kadłuba po bezpiecznym lądowaniu">
-                </button>
-                <figcaption>
-                  <span>Maui, Hawaje (1988)</span>
-                  <span>Kliknij zdjęcie</span>
-                </figcaption>
-              </figure>
-              <div class="card-content">
-                <div class="mb-2">
-                  <span class="badge bg-warning text-dark">Cudowne lądowanie</span>
-                </div>
-                <h3>Lot Aloha Airlines 243</h3>
-                <div class="card-meta">
-                  <span class="meta-date">28 kwietnia 1988</span>
-                  <span class="meta-victims">1 ofiara</span>
-                </div>
-                <p>W trakcie lotu dekompresja oderwała ponad 5 metrów dachu kadłuba Boeinga 737, lecz maszyna wylądowała w jednym kawałku.</p>
-              </div>
-            </article>
+                    <article class="ranking-card" data-rank="#2">
+                        <figure>
+                            <button type="button" class="card-img-trigger" data-bs-toggle="modal"
+                                    data-bs-target="#modalAloha"
+                                    aria-label="Otwórz tabelę szczegółów: Lot Aloha Airlines 243">
+                                <img src="img/aloha.jpg"
+                                     alt="Uszkodzony Boeing 737 linii Aloha Airlines bez części dachu kadłuba po bezpiecznym lądowaniu">
+                            </button>
+                            <figcaption>
+                                <span>Maui, Hawaje (1988)</span>
+                                <span>Kliknij zdjęcie</span>
+                            </figcaption>
+                        </figure>
+                        <div class="card-content">
+                            <div class="mb-2">
+                                <span class="badge bg-warning text-dark">Cudowne lądowanie</span>
+                            </div>
+                            <h3>Lot Aloha Airlines 243</h3>
+                            <div class="card-meta">
+                                <span class="meta-date">28 kwietnia 1988</span>
+                                <span class="meta-victims">1 ofiara</span>
+                            </div>
+                            <p>W trakcie lotu dekompresja oderwała ponad 5 metrów dachu kadłuba Boeinga 737, lecz
+                                maszyna wylądowała w jednym kawałku.</p>
+                        </div>
+                    </article>
 
-            <article class="ranking-card" data-rank="#3">
-              <figure>
-                <button type="button" class="card-img-trigger" data-bs-toggle="modal" data-bs-target="#modalHudson" aria-label="Otwórz tabelę szczegółów: Cud nad rzeką Hudson">
-                  <img src="img/hudson.jpg" alt="Airbus A320 lotu US Airways 1549 unoszący się na wodach rzeki Hudson w Nowym Jorku">
-                </button>
-                <figcaption>
-                  <span>Nowy Jork, USA (2009)</span>
-                  <span>Kliknij zdjęcie</span>
-                </figcaption>
-              </figure>
-              <div class="card-content">
-                <div class="mb-2">
-                  <span class="badge bg-success">Wszyscy przeżyli</span>
-                </div>
-                <h3>Cud nad rzeką Hudson (US Airways 1549)</h3>
-                <div class="card-meta">
-                  <span class="meta-date">15 stycznia 2009</span>
-                  <span class="meta-victims">0 ofiar</span>
-                </div>
-                <p>Po zderzeniu ze stadem ptaków i utracie obu silników kapitan Sullenberger bezpiecznie wodował na rzece Hudson.</p>
-              </div>
-            </article>
+                    <article class="ranking-card" data-rank="#3">
+                        <figure>
+                            <button type="button" class="card-img-trigger" data-bs-toggle="modal"
+                                    data-bs-target="#modalHudson"
+                                    aria-label="Otwórz tabelę szczegółów: Cud nad rzeką Hudson">
+                                <img src="img/hudson.jpg"
+                                     alt="Airbus A320 lotu US Airways 1549 unoszący się na wodach rzeki Hudson w Nowym Jorku">
+                            </button>
+                            <figcaption>
+                                <span>Nowy Jork, USA (2009)</span>
+                                <span>Kliknij zdjęcie</span>
+                            </figcaption>
+                        </figure>
+                        <div class="card-content">
+                            <div class="mb-2">
+                                <span class="badge bg-success">Wszyscy przeżyli</span>
+                            </div>
+                            <h3>Cud nad rzeką Hudson (US Airways 1549)</h3>
+                            <div class="card-meta">
+                                <span class="meta-date">15 stycznia 2009</span>
+                                <span class="meta-victims">0 ofiar</span>
+                            </div>
+                            <p>Po zderzeniu ze stadem ptaków i utracie obu silników kapitan Sullenberger bezpiecznie
+                                wodował na rzece Hudson.</p>
+                        </div>
+                    </article>
 
-            <article class="ranking-card" data-rank="#4">
-              <figure>
-                <button type="button" class="card-img-trigger" data-bs-toggle="modal" data-bs-target="#modalAeroflot593" aria-label="Otwórz tabelę szczegółów: Lot Aeroflot 593">
-                  <img src="img/aureflot.jpg" alt="Airbus A310 w barwach linii Aeroflot, model biorący udział w locie 593">
-                </button>
-                <figcaption>
-                  <span>Syberia, Rosja (1994)</span>
-                  <span>Kliknij zdjęcie</span>
-                </figcaption>
-              </figure>
-              <div class="card-content">
-                <div class="mb-2">
-                  <span class="badge bg-danger">Błąd ludzki</span>
+                    <article class="ranking-card" data-rank="#4">
+                        <figure>
+                            <button type="button" class="card-img-trigger" data-bs-toggle="modal"
+                                    data-bs-target="#modalAeroflot593"
+                                    aria-label="Otwórz tabelę szczegółów: Lot Aeroflot 593">
+                                <img src="img/aureflot.jpg"
+                                     alt="Airbus A310 w barwach linii Aeroflot, model biorący udział w locie 593">
+                            </button>
+                            <figcaption>
+                                <span>Syberia, Rosja (1994)</span>
+                                <span>Kliknij zdjęcie</span>
+                            </figcaption>
+                        </figure>
+                        <div class="card-content">
+                            <div class="mb-2">
+                                <span class="badge bg-danger">Błąd ludzki</span>
+                            </div>
+                            <h3>Lot Aeroflot 593</h3>
+                            <div class="card-meta">
+                                <span class="meta-date">23 marca 1994</span>
+                                <span class="meta-victims">75 ofiar</span>
+                            </div>
+                            <p>Pilot wpuścił do kokpitu swojego 15-letniego syna, który nieświadomie rozłączył część
+                                autopilota Airbusa A310.</p>
+                        </div>
+                    </article>
                 </div>
-                <h3>Lot Aeroflot 593</h3>
-                <div class="card-meta">
-                  <span class="meta-date">23 marca 1994</span>
-                  <span class="meta-victims">75 ofiar</span>
-                </div>
-                <p>Pilot wpuścił do kokpitu swojego 15-letniego syna, który nieświadomie rozłączył część autopilota Airbusa A310.</p>
-              </div>
-            </article>
-          </div>
-        </section>
-      </div>
-      <aside class="info-sidebar calendar-box" aria-label="Ciekawostka lotnicza">
-              <div class="calendar-header">
+                <nav aria-label="Nawigacja po stronach rankingu" class="mt-4">
+                    <ul class="pagination justify-content-center">
+                        <li class="page-item disabled">
+                            <span class="page-link">Poprzednia</span>
+                        </li>
+                        <li class="page-item active" aria-current="page">
+                            <span class="page-link">1</span>
+                        </li>
+                        <li class="page-item disabled">
+                            <a class="page-link" href="#" tabindex="-1" aria-disabled="true">2</a>
+                        </li>
+                        <li class="page-item disabled">
+                            <a class="page-link" href="#" tabindex="-1" aria-disabled="true">3</a>
+                        </li>
+                        <li class="page-item disabled">
+                            <a class="page-link" href="#" tabindex="-1" aria-disabled="true">Następna</a>
+                        </li>
+                    </ul>
+                </nav>
+            </section>
+        </div>
+        <aside class="info-sidebar calendar-box" aria-label="Ciekawostka lotnicza">
+            <div class="calendar-header">
                 <span class="calendar-label">Czy wiesz, że…</span>
                 <span class="calendar-date">Ciekawostka</span>
-              </div>
+            </div>
 
-              <div class="calendar-body">
+            <div class="calendar-body">
                 <h2 class="calendar-title">„Czarna skrzynka” wcale nie jest czarna</h2>
                 <p class="calendar-year">Rejestratory lotu FDR i CVR</p>
 
                 <figure class="sidebar-thumb">
-                      <img src="img/sidebars/recorder.jpg" alt="Rejestrator lotu czarna skrzynka">
+                    <img src="img/sidebars/recorder.jpg" alt="Rejestrator lotu czarna skrzynka">
                 </figure>
 
                 <ul class="stats-list">
-                  <li><strong>Kolor:</strong> w rzeczywistości maluje się ją na jaskrawy pomarańcz (<em>international orange</em>), by łatwiej było ją odnaleźć wśród szczątków.</li>
-                  <li><strong>Miejsce montażu:</strong> zazwyczaj trafia do ogona samolotu, który statystycznie najczęściej ulega najmniejszym uszkodzeniom podczas zderzenia.</li>
-                  <li><strong>Wytrzymałość:</strong> jej obudowa jest projektowana tak, aby przetrwać ekstremalne przeciążenia, intensywny pożar oraz wysokie ciśnienie na dnie oceanu.</li>
+                    <li><strong>Kolor:</strong> w rzeczywistości maluje się ją na jaskrawy pomarańcz (<em>international
+                        orange</em>), by łatwiej było ją odnaleźć wśród szczątków.
+                    </li>
+                    <li><strong>Miejsce montażu:</strong> zazwyczaj trafia do ogona samolotu, który statystycznie
+                        najczęściej ulega najmniejszym uszkodzeniom podczas zderzenia.
+                    </li>
+                    <li><strong>Wytrzymałość:</strong> jej obudowa jest projektowana tak, aby przetrwać ekstremalne
+                        przeciążenia, intensywny pożar oraz wysokie ciśnienie na dnie oceanu.
+                    </li>
                 </ul>
 
                 <p class="calendar-desc">
-                  Samolot pasażerski ma zazwyczaj dwa rejestratory: parametrów lotu (FDR) oraz rozmów w kokpicie (CVR). Po kontakcie z wodą automatycznie uruchamia się ich podwodny nadajnik lokalizacyjny.
+                    Samolot pasażerski ma zazwyczaj dwa rejestratory: parametrów lotu (FDR) oraz rozmów w kokpicie
+                    (CVR). Po kontakcie z wodą automatycznie uruchamia się ich podwodny nadajnik lokalizacyjny.
                 </p>
             </div>
         </aside>
     </div>
-  </main>
+</main>
 
-  <footer class="site-footer">
+<footer class="site-footer">
     <div class="container footer-flex">
-      <p class="mb-0">Źródła danych: raporty ICAO, ASN, NTSB. <a href="#top">Powrót na górę ↑</a></p>
+        <p class="mb-0">Źródła danych: raporty ICAO, ASN, NTSB. <a href="#top">Powrót na górę ↑</a></p>
     </div>
-  </footer>
+</footer>
 
-  <div class="modal fade" id="modalGimli" tabindex="-1" aria-labelledby="modalGimliLabel" aria-hidden="true">
+<div class="modal fade" id="modalGimli" tabindex="-1" aria-labelledby="modalGimliLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered modal-lg">
-      <div class="modal-content">
-        <div class="modal-header bg-dark text-white">
-          <h2 class="modal-title fs-5 text-white" id="modalGimliLabel">Szybowiec z Gimli (Lot Air Canada 143)</h2>
-          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Zamknij okno"></button>
+        <div class="modal-content">
+            <div class="modal-header bg-dark text-white">
+                <h2 class="modal-title fs-5 text-white" id="modalGimliLabel">Szybowiec z Gimli (Lot Air Canada 143)</h2>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Zamknij okno"></button>
+            </div>
+            <div class="modal-body">
+                <div class="table-responsive mb-3">
+                    <table class="table table-bordered table-sm details-table align-middle mb-0">
+                        <tbody>
+                        <tr>
+                            <th scope="row">Data zdarzenia</th>
+                            <td>23 lipca 1983</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Lokalizacja</th>
+                            <td>Gimli, Manitoba, Kanada</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Maszyna / Samolot</th>
+                            <td>Boeing 767-233</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Ofiary / Ocalali</th>
+                            <td class="modal-victims-value">0 ofiar (69 osób na pokładzie — wszyscy przeżyli)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Przyczyna / Przebieg</th>
+                            <td>Błąd przeliczenia jednostek paliwa (funty zamiast kilogramów) podczas przechodzenia na
+                                system metryczny
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h3 class="h6 fw-bold mb-2">Opis zdarzenia</h3>
+                <p class="mb-0 text-muted">Na wysokości ponad 12 km w Boeingu 767 zgasły oba silniki, ponieważ
+                    zatankowano mniej niż połowę wymaganego paliwa. Kapitan Bob Pearson, doświadczony szybownik,
+                    poszybował ogromnym odrzutowcem i wylądował bez silników na dawnym pasie wojskowym w Gimli,
+                    zamienionym akurat w tor wyścigowy.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
+            </div>
         </div>
-        <div class="modal-body">
-          <div class="table-responsive mb-3">
-            <table class="table table-bordered table-sm details-table align-middle mb-0">
-              <tbody>
-                <tr>
-                  <th scope="row">Data zdarzenia</th>
-                  <td>23 lipca 1983</td>
-                </tr>
-                <tr>
-                  <th scope="row">Lokalizacja</th>
-                  <td>Gimli, Manitoba, Kanada</td>
-                </tr>
-                <tr>
-                  <th scope="row">Maszyna / Samolot</th>
-                  <td>Boeing 767-233</td>
-                </tr>
-                <tr>
-                  <th scope="row">Ofiary / Ocalali</th>
-                  <td class="modal-victims-value">0 ofiar (69 osób na pokładzie — wszyscy przeżyli)</td>
-                </tr>
-                <tr>
-                  <th scope="row">Przyczyna / Przebieg</th>
-                  <td>Błąd przeliczenia jednostek paliwa (funty zamiast kilogramów) podczas przechodzenia na system metryczny</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <h3 class="h6 fw-bold mb-2">Opis zdarzenia</h3>
-          <p class="mb-0 text-muted">Na wysokości ponad 12 km w Boeingu 767 zgasły oba silniki, ponieważ zatankowano mniej niż połowę wymaganego paliwa. Kapitan Bob Pearson, doświadczony szybownik, poszybował ogromnym odrzutowcem i wylądował bez silników na dawnym pasie wojskowym w Gimli, zamienionym akurat w tor wyścigowy.</p>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
-        </div>
-      </div>
     </div>
-  </div>
+</div>
 
-  <div class="modal fade" id="modalAloha" tabindex="-1" aria-labelledby="modalAlohaLabel" aria-hidden="true">
+<div class="modal fade" id="modalAloha" tabindex="-1" aria-labelledby="modalAlohaLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered modal-lg">
-      <div class="modal-content">
-        <div class="modal-header bg-dark text-white">
-          <h2 class="modal-title fs-5 text-white" id="modalAlohaLabel">Lot Aloha Airlines 243 („Latający kabriolet”)</h2>
-          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Zamknij okno"></button>
+        <div class="modal-content">
+            <div class="modal-header bg-dark text-white">
+                <h2 class="modal-title fs-5 text-white" id="modalAlohaLabel">Lot Aloha Airlines 243 („Latający
+                    kabriolet”)</h2>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Zamknij okno"></button>
+            </div>
+            <div class="modal-body">
+                <div class="table-responsive mb-3">
+                    <table class="table table-bordered table-sm details-table align-middle mb-0">
+                        <tbody>
+                        <tr>
+                            <th scope="row">Data zdarzenia</th>
+                            <td>28 kwietnia 1988</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Lokalizacja</th>
+                            <td>Okolice wyspy Maui, Hawaje, USA</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Maszyna / Samolot</th>
+                            <td>Boeing 737-297</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Ofiary / Ocalali</th>
+                            <td class="modal-victims-value">1 ofiara (stewardesa), 94 osoby ocalały</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Przyczyna / Przebieg</th>
+                            <td>Zmęczenie materiału i korozja kadłuba po niemal 90 tysiącach krótkich lotów nad
+                                oceanem
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h3 class="h6 fw-bold mb-2">Opis zdarzenia</h3>
+                <p class="mb-0 text-muted">Na wysokości 7300 metrów wybuchowa dekompresja zerwała ponad 5 metrów
+                    poszycia dachu przedniej części kadłuba. Mimo ogromnych uszkodzeń konstrukcyjnych i pędu wiatru
+                    piloci zdołali bezpiecznie wylądować na lotnisku w Kahului. Wypadek całkowicie zmienił zasady
+                    inspekcji starzejących się samolotów.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
+            </div>
         </div>
-        <div class="modal-body">
-          <div class="table-responsive mb-3">
-            <table class="table table-bordered table-sm details-table align-middle mb-0">
-              <tbody>
-                <tr>
-                  <th scope="row">Data zdarzenia</th>
-                  <td>28 kwietnia 1988</td>
-                </tr>
-                <tr>
-                  <th scope="row">Lokalizacja</th>
-                  <td>Okolice wyspy Maui, Hawaje, USA</td>
-                </tr>
-                <tr>
-                  <th scope="row">Maszyna / Samolot</th>
-                  <td>Boeing 737-297</td>
-                </tr>
-                <tr>
-                  <th scope="row">Ofiary / Ocalali</th>
-                  <td class="modal-victims-value">1 ofiara (stewardesa), 94 osoby ocalały</td>
-                </tr>
-                <tr>
-                  <th scope="row">Przyczyna / Przebieg</th>
-                  <td>Zmęczenie materiału i korozja kadłuba po niemal 90 tysiącach krótkich lotów nad oceanem</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <h3 class="h6 fw-bold mb-2">Opis zdarzenia</h3>
-          <p class="mb-0 text-muted">Na wysokości 7300 metrów wybuchowa dekompresja zerwała ponad 5 metrów poszycia dachu przedniej części kadłuba. Mimo ogromnych uszkodzeń konstrukcyjnych i pędu wiatru piloci zdołali bezpiecznie wylądować na lotnisku w Kahului. Wypadek całkowicie zmienił zasady inspekcji starzejących się samolotów.</p>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
-        </div>
-      </div>
     </div>
-  </div>
+</div>
 
-  <div class="modal fade" id="modalHudson" tabindex="-1" aria-labelledby="modalHudsonLabel" aria-hidden="true">
+<div class="modal fade" id="modalHudson" tabindex="-1" aria-labelledby="modalHudsonLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered modal-lg">
-      <div class="modal-content">
-        <div class="modal-header bg-dark text-white">
-          <h2 class="modal-title fs-5 text-white" id="modalHudsonLabel">Cud nad rzeką Hudson (Lot US Airways 1549)</h2>
-          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Zamknij okno"></button>
+        <div class="modal-content">
+            <div class="modal-header bg-dark text-white">
+                <h2 class="modal-title fs-5 text-white" id="modalHudsonLabel">Cud nad rzeką Hudson (Lot US Airways
+                    1549)</h2>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Zamknij okno"></button>
+            </div>
+            <div class="modal-body">
+                <div class="table-responsive mb-3">
+                    <table class="table table-bordered table-sm details-table align-middle mb-0">
+                        <tbody>
+                        <tr>
+                            <th scope="row">Data zdarzenia</th>
+                            <td>15 stycznia 2009</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Lokalizacja</th>
+                            <td>Rzeka Hudson, Nowy Jork, USA</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Maszyna / Samolot</th>
+                            <td>Airbus A320-214</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Ofiary / Ocalali</th>
+                            <td class="modal-victims-value">0 ofiar (155 osób na pokładzie — wszyscy przeżyli)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Przyczyna / Przebieg</th>
+                            <td>Zderzenie ze stadem gęsi kanadyjskich i jednoczesna utrata obu silników tuż po starcie
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h3 class="h6 fw-bold mb-2">Opis zdarzenia</h3>
+                <p class="mb-0 text-muted">Zaledwie 3 minuty po starcie z lotniska LaGuardia ptaki zniszczyły oba
+                    silniki Airbusa A320. Kapitan Chesley „Sully” Sullenberger uznał, że samolot nie doleci do żadnego
+                    lotniska i wykonał podręcznikowe wodowanie na lodowatej rzece Hudson, a pasażerowie ewakuowali się
+                    na skrzydła.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
+            </div>
         </div>
-        <div class="modal-body">
-          <div class="table-responsive mb-3">
-            <table class="table table-bordered table-sm details-table align-middle mb-0">
-              <tbody>
-                <tr>
-                  <th scope="row">Data zdarzenia</th>
-                  <td>15 stycznia 2009</td>
-                </tr>
-                <tr>
-                  <th scope="row">Lokalizacja</th>
-                  <td>Rzeka Hudson, Nowy Jork, USA</td>
-                </tr>
-                <tr>
-                  <th scope="row">Maszyna / Samolot</th>
-                  <td>Airbus A320-214</td>
-                </tr>
-                <tr>
-                  <th scope="row">Ofiary / Ocalali</th>
-                  <td class="modal-victims-value">0 ofiar (155 osób na pokładzie — wszyscy przeżyli)</td>
-                </tr>
-                <tr>
-                  <th scope="row">Przyczyna / Przebieg</th>
-                  <td>Zderzenie ze stadem gęsi kanadyjskich i jednoczesna utrata obu silników tuż po starcie</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <h3 class="h6 fw-bold mb-2">Opis zdarzenia</h3>
-          <p class="mb-0 text-muted">Zaledwie 3 minuty po starcie z lotniska LaGuardia ptaki zniszczyły oba silniki Airbusa A320. Kapitan Chesley „Sully” Sullenberger uznał, że samolot nie doleci do żadnego lotniska i wykonał podręcznikowe wodowanie na lodowatej rzece Hudson, a pasażerowie ewakuowali się na skrzydła.</p>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
-        </div>
-      </div>
     </div>
-  </div>
+</div>
 
-  <div class="modal fade" id="modalAeroflot593" tabindex="-1" aria-labelledby="modalAeroflot593Label" aria-hidden="true">
+<div class="modal fade" id="modalAeroflot593" tabindex="-1" aria-labelledby="modalAeroflot593Label" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered modal-lg">
-      <div class="modal-content">
-        <div class="modal-header bg-dark text-white">
-          <h2 class="modal-title fs-5 text-white" id="modalAeroflot593Label">Lot Aeroflot 593 (Dziecko za sterami)</h2>
-          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Zamknij okno"></button>
+        <div class="modal-content">
+            <div class="modal-header bg-dark text-white">
+                <h2 class="modal-title fs-5 text-white" id="modalAeroflot593Label">Lot Aeroflot 593 (Dziecko za
+                    sterami)</h2>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Zamknij okno"></button>
+            </div>
+            <div class="modal-body">
+                <div class="table-responsive mb-3">
+                    <table class="table table-bordered table-sm details-table align-middle mb-0">
+                        <tbody>
+                        <tr>
+                            <th scope="row">Data zdarzenia</th>
+                            <td>23 marca 1994</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Lokalizacja</th>
+                            <td>Okolice Mieżdurieczenska, obwód kemerowski, Rosja</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Maszyna / Samolot</th>
+                            <td>Airbus A310-304</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Ofiary / Ocalali</th>
+                            <td class="modal-victims-value">75 ofiar (brak ocalałych)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Przyczyna / Przebieg</th>
+                            <td>Wpuszczenie dzieci pilota do kokpitu i nieświadome rozłączenie części autopilota</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h3 class="h6 fw-bold mb-2">Opis zdarzenia</h3>
+                <p class="mb-0 text-muted">Podczas spokojnego lotu do Hongkongu pilot pozwolił swoim dzieciom usiąść za
+                    sterami. 15-letni syn, mocniej poruszając wolantem, nieświadomie rozłączył sterowanie lotkami przez
+                    autopilota. Samolot wszedł w stromy przechył i korkociąg, a załoga nie zdołała go wyprowadzić przed
+                    uderzeniem w ziemię.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
+            </div>
         </div>
-        <div class="modal-body">
-          <div class="table-responsive mb-3">
-            <table class="table table-bordered table-sm details-table align-middle mb-0">
-              <tbody>
-                <tr>
-                  <th scope="row">Data zdarzenia</th>
-                  <td>23 marca 1994</td>
-                </tr>
-                <tr>
-                  <th scope="row">Lokalizacja</th>
-                  <td>Okolice Mieżdurieczenska, obwód kemerowski, Rosja</td>
-                </tr>
-                <tr>
-                  <th scope="row">Maszyna / Samolot</th>
-                  <td>Airbus A310-304</td>
-                </tr>
-                <tr>
-                  <th scope="row">Ofiary / Ocalali</th>
-                  <td class="modal-victims-value">75 ofiar (brak ocalałych)</td>
-                </tr>
-                <tr>
-                  <th scope="row">Przyczyna / Przebieg</th>
-                  <td>Wpuszczenie dzieci pilota do kokpitu i nieświadome rozłączenie części autopilota</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <h3 class="h6 fw-bold mb-2">Opis zdarzenia</h3>
-          <p class="mb-0 text-muted">Podczas spokojnego lotu do Hongkongu pilot pozwolił swoim dzieciom usiąść za sterami. 15-letni syn, mocniej poruszając wolantem, nieświadomie rozłączył sterowanie lotkami przez autopilota. Samolot wszedł w stromy przechył i korkociąg, a załoga nie zdołała go wyprowadzić przed uderzeniem w ziemię.</p>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
-        </div>
-      </div>
     </div>
-  </div>
+</div>
 
-  <div class="modal fade" id="methodologyModal" tabindex="-1" aria-labelledby="methodologyModalLabel" aria-hidden="true">
+<div class="modal fade" id="methodologyModal" tabindex="-1" aria-labelledby="methodologyModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content">
-        <div class="modal-header bg-dark text-white">
-          <h2 class="modal-title fs-5 text-white" id="methodologyModalLabel">Metodologia i źródła danych</h2>
-          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Zamknij okno"></button>
+        <div class="modal-content">
+            <div class="modal-header bg-dark text-white">
+                <h2 class="modal-title fs-5 text-white" id="methodologyModalLabel">Metodologia i źródła danych</h2>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Zamknij okno"></button>
+            </div>
+            <div class="modal-body">
+                <p class="mb-0">Podstrona „Najciekawsze” prezentuje wybrane katastrofy i incydenty lotnicze wyróżniające
+                    się nietypowym przebiegiem, niezwykłym zbiegiem okoliczności lub mistrzowskim pilotażem załogi.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
+            </div>
         </div>
-        <div class="modal-body">
-          <p class="mb-0">Podstrona „Najciekawsze” prezentuje wybrane katastrofy i incydenty lotnicze wyróżniające się nietypowym przebiegiem, niezwykłym zbiegiem okoliczności lub mistrzowskim pilotażem załogi.</p>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zamknij</button>
-        </div>
-      </div>
     </div>
-  </div>
+</div>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
