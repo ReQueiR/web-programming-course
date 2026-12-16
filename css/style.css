@@ -383,7 +383,7 @@ select:focus-visible {
 .calendar-date {
   background-color: var(--color-accent);
   color: #ffffff;
-  font-family: var(--font-mono);
+    font-family: var(--font-mono), serif;
   font-size: 0.8rem;
   font-weight: 700;
   padding: 0.25rem 0.6rem;
